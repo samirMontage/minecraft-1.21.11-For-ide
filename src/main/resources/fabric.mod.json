@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mymod",
+  "version": "${version}",
+  "name": "My Mod",
+  "description": "A simple Fabric mod for Minecraft 1.21.11",
+  "authors": [
+    "You"
+  ],
+  "contact": {
+    "homepage": "https://github.com/yourusername/mymod",
+    "sources": "https://github.com/yourusername/mymod"
+  },
+  "license": "MIT",
+  "icon": "assets/mymod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.mymod.MyMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
